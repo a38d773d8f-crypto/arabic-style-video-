@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10121b">
+  <title>Animation AI Studio | استوديو الرسوم المتحركة</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-view="dashboard" aria-label="الرئيسية">
+        <span class="brand-mark">✦</span>
+        <span><strong>ANIMATION</strong><small>استوديو مجاني للفيديو</small></span>
+      </a>
+      <div class="sidebar-label">مساحة العمل</div>
+      <nav id="navigation" aria-label="التنقل الرئيسي">
+        <button class="nav-link active" data-view="dashboard"><span>⌂</span> لوحة التحكم</button>
+        <button class="nav-link" data-view="script"><span>✎</span> كاتب السيناريو</button>
+        <button class="nav-link" data-view="storyboard"><span>▤</span> لوحة المشاهد</button>
+        <button class="nav-link" data-view="images"><span>▧</span> استوديو الصور</button>
+        <button class="nav-link" data-view="voice"><span>♫</span> استوديو الصوت العربي</button>
+        <button class="nav-link" data-view="subtitles"><span>▱</span> محرر الترجمة</button>
+        <button class="nav-link" data-view="timeline"><span>▥</span> الخط الزمني</button>
+        <button class="nav-link" data-view="render"><span>▶</span> تصدير الفيديو</button>
+        <button class="nav-link" data-view="youtube"><span>↗</span> مساعد YouTube</button>
+        <button class="nav-link" data-view="library"><span>▦</span> مكتبة المشاريع</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="nav-link" data-view="services"><span>◈</span> الخدمات المجانية</button>
+        <div class="free-chip"><i></i> الوضع المجاني فقط مفعّل</div>
+        <div class="sidebar-caption">مشاريعك وملفاتك تبقى على جهازك.</div>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">✦</span> Animation Studio</div>
+        <div class="breadcrumbs"><span>مساحة العمل</span><b>/</b><strong id="page-title">لوحة التحكم</strong></div>
+        <div class="top-actions">
+          <span class="local-status"><i id="server-dot"></i><span id="server-label">جارٍ فحص الخدمات المحلية</span></span>
+          <button class="icon-button" title="الخدمات المجانية" aria-label="الخدمات المجانية" data-view="services">◈</button>
+          <button class="avatar" title="محلي وآمن">م</button>
+        </div>
+      </header>
+      <div id="workspace" class="workspace" aria-live="polite"></div>
+      <div id="toast" class="toast" role="status"></div>
+    </main>
+  </div>
+</body>
+</html>

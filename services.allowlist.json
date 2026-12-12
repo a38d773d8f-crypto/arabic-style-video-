@@ -1,0 +1,18 @@
+{
+  "freeOnlyMode": true,
+  "remoteHosts": {
+    "gemini": "generativelanguage.googleapis.com",
+    "pexels": "api.pexels.com"
+  },
+  "localHosts": [
+    "127.0.0.1",
+    "localhost"
+  ],
+  "blockedHosts": [
+    "api.openai.com",
+    "api.replicate.com",
+    "api.elevenlabs.io",
+    "api.runwayml.com"
+  ],
+  "notes": "Only the named free-tier integrations are implemented. Remote calls require explicit no-billing free-tier confirmation in the server environment."
+}
